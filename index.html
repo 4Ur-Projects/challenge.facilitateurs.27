@@ -412,7 +412,7 @@ function renderProfile(){
   $('#profile').innerHTML=`<div><label id="meLbl" style="margin-top:0">Participant</label><div class="selz"><div class="selg" role="group" aria-labelledby="meLbl">${data.participants.map(q=>`<button type="button" class="btn s fb${q.id===ui.me?' on':' o'}" data-id="${q.id}" aria-pressed="${q.id===ui.me}">${esc(nick(q))}</button>`).join('')}</div><div class="seln">
 <a
   class="pdf"
-  href="documents/Notice_Challenge_Facilitateurs_Impact_FY27.pdf"
+  href="https://4ur-projects.github.io/challenge.facilitateurs.27/documents/Notice_Challenge_Facilitateurs_Impact_FY27.pdf"
   download="Notice_Challenge_Facilitateurs_Impact_FY27.pdf"
 >
   📥 Télécharger la notice du Challenge Impact FY27
