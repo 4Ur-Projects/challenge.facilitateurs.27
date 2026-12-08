@@ -409,7 +409,15 @@ function triggerLevelUp(i){
 }
 function renderProfile(){
   const p=getLeaderboard().find(x=>x.id===ui.me),cur=getCurrentLevel(p.points);
-  $('#profile').innerHTML=`<div><label id="meLbl" style="margin-top:0">Participant</label><div class="selz"><div class="selg" role="group" aria-labelledby="meLbl">${data.participants.map(q=>`<button type="button" class="btn s fb${q.id===ui.me?' on':' o'}" data-id="${q.id}" aria-pressed="${q.id===ui.me}">${esc(nick(q))}</button>`).join('')}</div><div class="seln"><a class="pdf" href="Notice_Challenge_Facilitateurs_Impact_FY27.pdf" target="_blank" rel="noopener">📄 Consulter les règles du challenge (PDF)</a></div></div></div>
+  $('#profile').innerHTML=`<div><label id="meLbl" style="margin-top:0">Participant</label><div class="selz"><div class="selg" role="group" aria-labelledby="meLbl">${data.participants.map(q=>`<button type="button" class="btn s fb${q.id===ui.me?' on':' o'}" data-id="${q.id}" aria-pressed="${q.id===ui.me}">${esc(nick(q))}</button>`).join('')}</div><div class="seln">
+<a
+  class="pdf"
+  href="documents/Notice_Challenge_Facilitateurs_Impact_FY27.pdf"
+  download="Notice_Challenge_Facilitateurs_Impact_FY27.pdf"
+>
+  📥 Télécharger la notice du Challenge Impact FY27
+</a>
+</div></div></div>
     <div style="text-align:center;padding:14px 0"><h2 style="margin:0;font-size:1.5rem">${nick(p)}</h2><div class="pts" style="font-size:3.2rem">#${p.rank}/${GC.totalParticipants}</div><small>au classement</small></div>
     <div style="text-align:center"><b>${cur?cur.icon+' '+cur.name:GC.startLabel}</b></div>
     <button class="btn big" id="addBtn" type="button" style="margin-bottom:0">＋ Ajouter une action</button>`;
